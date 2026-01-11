@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Our Services| Services</title>
+  <meta name="description" content="Professional ICT, web development, grahpic designer, CCTV installer and digital services in Ghana.">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+  <script>
+  const faders = document.querySelectorAll('.fade-in');
+
+  const appearOnScroll = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('show');
+      }
+    });
+  }, { threshold: 0.2 });
+
+  faders.forEach(fader => {
+    appearOnScroll.observe(fader);
+  });
+</script>
+<!-- services.html -->
+<body id="service">
+<body>
+
+<header>
+  <h1>Our Services</h1>
+
+  <p>
+<img src="Ser.jpg" alt="Prince Osei" width="100" style="border-radius:50%; margin-top:15px;"> Education • ICT • Digital Services . CCTV Installation</p>
+  
+<nav>
+  <a href="index.html" class="nav-link">Home</a>
+  <a href="service.html" class="nav-link">Services</a>
+  <a href="contact.html" class="nav-link">Contact</a>
+<a href="cctv.html" class="nav-link">CCTV Cameras Installation</a>
+ <a href="graphicanimatorediting.html" class="nav-link">Graphic Animation Editing</a>
+</nav>
+  
+</header>
+
+<section>
+  <h2>Our Services</h2>
+  <ul>
+    <li>Website Development (School, Personal, Business)</li>
+    <li>ICT Training & Digital Skills</li>
+    <li>School Website Maintenance</li>
+    <li>Cybersecurity Awareness & Consulting</li>
+    <li>Graphic design</li>
+    <li>Driving</li>
+    <li>CCTV Installation and Maintenance</li>
+    <li>Mobile Money & Online Payment Integration</li>
+    <li>SEO & Google Analytics Setup</li>
+  </ul>
+</section>
+
+<footer>
+  <p>© 2026 Agege Poliz IT Consult</p>
+</footer>
+  
+</body>
+</html>

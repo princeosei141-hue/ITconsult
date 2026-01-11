@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Agege Poliz IT Consult and CCTV | Contact</title>
+  <meta name="description" content="Contact Agege Poliz IT Consult & CCTV Installation for web development and digital services in Ghana.">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<script>
+  const faders = document.querySelectorAll('.fade-in');
+
+  const appearOnScroll = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('show');
+      }
+    });
+  }, { threshold: 0.2 });
+
+  faders.forEach(fader => {
+    appearOnScroll.observe(fader);
+  });
+</script>
+<!-- contact.html -->
+<body id="contact">
+<body>
+<header>
+  <h1> 
+<img src="Cont.jpg" alt="Prince Osei" width="200" style="border-radius:50%; margin-top:15px;"></h1>
+  <p>ICT/IT Education • Animation • Digital Services . CCTV . Graphic Design . Driving </p>
+  
+<nav>
+  <a href="index.html" class="nav-link">Home</a>
+  <a href="service.html" class="nav-link">Services</a>
+  <a href="contact.html" class="nav-link">Contact</a>
+<a href="cctv.html" class="nav-link">CCTV Cameras Installation</a>
+ <a href="graphicanimatorediting.html" class="nav-link">Graphic Animation Editing</a>
+</nav>
+  
+</header>
+
+<section>
+  <h2>Contact Us</h2>
+  <form action="https://formspree.io/f/maqqwvdq" method="POST">
+    <input type="text" name="name" placeholder="Your Name" required>
+    <input type="email" name="email" placeholder="Your Email" required>
+    <textarea name="message" placeholder="Your Message" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+
+  <h3>Other Ways to Reach Us</h3>
+  <p>Email: <strong>princeosei141@yahoo.com</strong></p>
+  <p>WhatsApp: <strong>+233248823209</strong></p>
+  <p>Mobile Money Payments:</p>
+  <ul>
+    <li>MTN MoMo: 024 882 3209</li>
+    <p>Please send payment and WhatsApp screenshot for confirmation.</p>
+  </ul>
+ <a href="https://wa.me/233248823209?text=Hello%20I%20need%20your%20services"
+   class="whatsapp" target="_blank">💬</a>
+  <div class="socials">
+    <a href="https://facebook.com/posei78" target="_blank">Facebook</a>
+    <a href="https://linkedin.com/in/yourprofile" target="_blank">LinkedIn</a>
+
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Agege Poliz IT Consult</p>
+</footer>
+<script>
+  const mobileMenu = document.getElementById('mobile-menu');
+  const navLinks = document.querySelector('.nav-links');
+
+  mobileMenu.addEventListener('click', () => {
+    navLinks.classList.toggle('active');
+  });
+</script>
+</body>
+</html>

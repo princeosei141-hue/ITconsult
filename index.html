@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Prince Osei | Education & Technology Consultant</title>
+
+  <meta name="description" content="Prince Osei – Education, ICT, and technology consulting services. Personal website, portfolio, and contact information.">
+  <meta name="keywords" content="Prince Osei, education consultant, ICT teacher, web development Ghana">
+  <meta name="author" content="Prince Osei">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<script>
+  const faders = document.querySelectorAll('.fade-in');
+
+  const appearOnScroll = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('show');
+      }
+    });
+  }, { threshold: 0.2 });
+
+  faders.forEach(fader => {
+    appearOnScroll.observe(fader);
+  });
+</script>
+<!-- index.html -->
+<body id="home">
+<body>
+
+  <header>
+    <h1>AgegePoliz IT Consult & CCTV Installation</h1>
+    <h2>P. O. Box 393 Mampong Ashanti </h2>
+    <p>Educator | Tech Enthusiast | Lifelong Learner | Digital Safety |Graphic Designer | Video Editing | CCTV Camera Installer </p>
+    
+<img src="Pass.jpg" alt="Prince Osei" width="150" style="border-radius:50%; margin-top:15px;">
+  </header>
+<nav>
+  <div class="nav-container">
+    <div class="logo">AgegePolizITConsult                 [MENU]</div>
+    <div class="menu-toggle" id="mobile-menu">☰</div>
+    <ul class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="service.html">Services</a>
+      <a href="contact.html">Contact</a>
+      </li><a href="cctv.html" class="nav-link">CCTV Cameras Installation</a>
+       </li><a href="graphicanimatorediting.html" class="nav-link">Graphic Animation Editing</a>
+    </ul>
+  </div>
+<section>
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I am Prince Osei Mensah, passionate about education, technology, and personal growth.
+      I am into CCTV Cameras Installtion, your location is not a problems.
+      Graphic Designer,
+      Animation, and
+      I enjoy learning new digital skills and using technology to solve real-life problems.
+    </p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li>Teaching & Educational Administration</li>
+      <li>Basic Web Development (HTML & CSS)</li>
+      <li>Cybersecurity Awareness</li>
+      <li>Computer Applications</li>
+      <li>CCTV Cameras Installation</li>
+      <li>Graphic Design</li>
+      <li>Animation</li>
+      <li>Video Editing</li>
+    </ul>
+  </section>
+  
+<section id="portfolio">
+  <h2>Portfolio</h2>
+  <div class="project">
+    <h3>Personal Website</h3>
+    <p>Into Building a responsive personal website built using HTML and CSS on a mobile phone.</p>
+  </div>
+  <div class="project">
+    <h3>School ICT Support</h3>
+    <p>Provided ICT support and digital guidance for students and staff.</p>
+  </div>
+<section id="portfolio">
+  <h2>Portfolio</h2>
+
+  <div class="gallery">
+    <img src="Web.jpg" onclick="openLightbox(this.src)">
+    <img src="Ani.jpg" onclick="openLightbox(this.src)">
+    <img src="Pass.jpg" onclick="openLightbox(this.src)">
+  </div>
+</section>
+
+<!-- Lightbox -->
+<div id="lightbox" onclick="closeLightbox()">
+  <img id="lightbox-img">
+</div>
+</section>
+<script>
+  function openLightbox(src) {
+    document.getElementById('lightbox').style.display = 'flex';
+    document.getElementById('lightbox-img').src = src;
+  }
+
+  function closeLightbox() {
+    document.getElementById('lightbox').style.display = 'none';
+  }
+</script>
+  <footer>
+    <p>© 2026 Prince Osei Mensah(AgegePoliz IT Consult)</p>
+  </footer>
+  
+<script>
+  const mobileMenu = document.getElementById('mobile-menu');
+  const navLinks = document.querySelector('.nav-links');
+
+  mobileMenu.addEventListener('click', () => {
+    navLinks.classList.toggle('active');
+  });
+</script>
+</body>
+</html>
